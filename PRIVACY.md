@@ -1,6 +1,6 @@
 # Política de privacidad de Infyter
 
-Última actualización: 27 de noviembre de 2026.
+Última actualización: 2 de diciembre de 2026.
 
 Infyter funciona localmente y no requiere una cuenta. La aplicación no
 incluye publicidad, analítica ni rastreadores propios, y no envía
@@ -51,6 +51,38 @@ las de iCloud o de la computadora en iPhone, o al pasar tus datos a un
 teléfono nuevo). Podés apagar el conteo en Ajustes o quitar el permiso en los
 ajustes del sistema o en Health Connect; "Borrar todos mis datos" borra
 también los pasos guardados.
+
+## Datos de salud y actividad física
+
+Infyter accede a datos de salud solo si activás el conteo de pasos.
+
+**Qué datos.** La cantidad de pasos de cada día. En Android 14 o superior se
+leen de Health Connect, con el permiso de lectura de pasos
+(`android.permission.health.READ_STEPS`). En las demás versiones de Android se
+leen del sensor de pasos del teléfono, con el permiso de actividad física. En
+iPhone, del sensor de movimiento del sistema (Core Motion). La app también usa
+el peso corporal y las medidas que cargás vos.
+
+**Cómo se accede.** Solo lectura, solo con la app abierta y solo los últimos
+7 días. Infyter no escribe en Health Connect ni lee ningún otro tipo de dato de
+salud.
+
+**Para qué se usan.** Para mostrarte tus pasos, tu meta diaria y tu historial,
+para estimar las calorías activas, y para incluirlos en los resúmenes de
+progreso que decidas compartir.
+
+**Dónde se guardan.** Solo en tu teléfono. Infyter no recopila estos datos: no
+los envía a ningún servidor ni al desarrollador, no los vende, no los usa para
+publicidad y no los comparte con terceros. La app no pide acceso a internet.
+
+**Conservación y borrado.** Quedan en el teléfono hasta que los borres con
+"Borrar todos mis datos" en Ajustes o desinstales la app. Podés apagar el
+conteo en Ajustes y quitar el permiso en Health Connect o en los ajustes del
+sistema cuando quieras.
+
+**Uso limitado.** El uso que hace Infyter de la información recibida de Health
+Connect cumple la Política de permisos de Health Connect, incluidos los
+requisitos de uso limitado.
 
 Desinstalar la aplicación o usar la función correspondiente del sistema puede
 eliminar los datos locales, que también se borran con "Borrar todos mis datos"
